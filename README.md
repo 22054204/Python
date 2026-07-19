@@ -2,10 +2,10 @@
 
 <p align="center">
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
+![Version](https://img.shields.io/badge/Version-3.14-blue)
 ![Status](https://img.shields.io/badge/Status-Active-success)
-![Learning](https://img.shields.io/badge/Learning-In%20Progress-orange)
-![Repository](https://img.shields.io/badge/Repository-Educational-informational)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 </p>
 

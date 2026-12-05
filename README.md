@@ -1,255 +1,75 @@
 # Python Learning Repository
 
-<p align="center">
+A collection of my **Python programs and GeeksforGeeks solutions**, documenting my journey of learning and strengthening Python through hands-on practice.
 
-![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active-success)
-![License](https://img.shields.io/badge/License-MIT-green)
-
-</p>
-
-A structured collection of Python programs, notes, mini-projects, and coding exercises documenting my complete Python learning journey.
-
-This repository is updated topic-by-topic as I progress through Python fundamentals, object-oriented programming, file handling, APIs, GUI development, and practical projects.
+I initially started learning Python in PyCharm and am now continuing through structured problem-solving on GeeksforGeeks, with the goal of building a strong foundation for **Machine Learning and Artificial Intelligence**.
 
 ---
 
-# Repository Overview
+## Repository Overview
 
-This repository serves as a personal learning journal where each topic is explored individually before moving to the next one. Every concept is accompanied by practical examples and mini projects to reinforce learning through hands-on coding.
+This repository contains my original Python practice programs and is intended to grow with my accepted GeeksforGeeks submissions.
 
----
+- **Python fundamentals:** [Print Statements](PrintStatements.py) and [Variables](Variables.py), written during my initial learning phase.
+- **GeeksforGeeks practice:** Python solutions from the [Python Programming 360 Sheet](https://www.geeksforgeeks.org/explore/python-programming-360), to be synchronized automatically.
 
-# Learning Roadmap
-
-## Fundamentals
-
-- [ ] Python Introduction and Print Statements
-- [ ] Variables
-- [ ] Type Casting
-- [ ] User Input
-- [ ] Arithmetic & Math
-- [ ] If Statements
-- [ ] Logical Operators
-- [ ] Conditional Expressions
-- [ ] String Methods
-- [ ] String Indexing
-- [ ] Format Specifiers
-- [ ] While Loops
-- [ ] For Loops
-- [ ] Nested Loops
+The goal is to keep each practice problem alongside its solution, including the problem statement, examples, and constraints wherever available, making revision easy.
 
 ---
 
-## Collections
+## Topics
 
-- [ ] Lists
-- [ ] Sets
-- [ ] Tuples
-- [ ] 2D Collections
-- [ ] Dictionaries
+I am working through the following topics:
 
----
-
-## Functions & Advanced Concepts
-
-- [ ] Functions
-- [ ] Default Arguments
-- [ ] Keyword Arguments
-- [ ] *args & **kwargs
-- [ ] Iterables
-- [ ] Membership Operators
-- [ ] List Comprehensions
-- [ ] Match-Case Statements
-- [ ] Modules
-- [ ] Scope Resolution
-- [ ] `if __name__ == "__main__"`
+- Input and Output
+- Data Types
+- Operators
+- Conditional Statements
+- Loops
+- Functions
+- Lists
+- Strings
+- Object-Oriented Programming
+- Advanced Python Concepts
+- Data Structures
 
 ---
 
-## Object-Oriented Programming
+## Learning Approach
 
-- [ ] Classes & Objects
-- [ ] Class Variables
-- [ ] Inheritance
-- [ ] Multiple Inheritance
-- [ ] super()
-- [ ] Polymorphism
-- [ ] Duck Typing
-- [ ] Static Methods
-- [ ] Class Methods
-- [ ] Magic Methods
-- [ ] @property
-- [ ] Decorators
+1. Understand the concept and its syntax.
+2. Practice with small examples.
+3. Solve problems independently.
+4. Debug and improve solutions whenever necessary.
+5. Maintain accepted solutions on GitHub for future revision.
+
+I focus on writing simple, readable code and understanding the logic behind each solution rather than memorizing syntax or approaches.
 
 ---
 
-## File Handling & Exception Handling
+## Purpose
 
-- [ ] Exception Handling
-- [ ] File Detection
-- [ ] Writing Files
-- [ ] Reading Files
+While Java remains my primary language for Data Structures and Algorithms, I am revisiting Python to prepare for further learning in Machine Learning, AI, and Data Science.
 
----
-
-## Date & Time
-
-- [ ] Dates & Times
+This repository serves as a personal learning journal, a reference for revision, and a record of my progress.
 
 ---
 
-## Multithreading
+## Repository Details
 
-- [ ] Multithreading
+| | |
+| --- | --- |
+| **Language** | Python |
+| **Practice Platform** | GeeksforGeeks |
+| **Learning Resource** | Python Programming 360 Sheet |
+| **Status** | Ongoing Learning |
 
----
+## Profiles & Resources
 
-## APIs
-
-- [ ] Request API Data
-
----
-
-## GUI Development (PyQt5)
-
-- [ ] PyQt5 Introduction
-- [ ] Labels
-- [ ] Images
-- [ ] Layout Managers
-- [ ] Buttons
-- [ ] Checkboxes
-- [ ] Radio Buttons
-- [ ] Line Edits
-- [ ] CSS Styling
+- [GeeksforGeeks Profile](https://www.geeksforgeeks.org/profile/ranjan22054204)
+- [Python Programming 360 Sheet](https://www.geeksforgeeks.org/explore/python-programming-360)
+- [LeetCode DSA Problems — Java](https://github.com/22054204/LeetCode-DSA-Problems)
 
 ---
 
-## Mini Projects
-
-- [ ] Madlibs Game
-- [ ] Calculator
-- [ ] Weight Conversion Program
-- [ ] Temperature Conversion Program
-- [ ] Compound Interest Calculator
-- [ ] Countdown Timer
-- [ ] Shopping Cart Program
-- [ ] Quiz Game
-- [ ] Concession Stand Program
-- [ ] Number Guessing Game
-- [ ] Rock Paper Scissors
-- [ ] Dice Roller Program
-- [ ] Banking Program
-- [ ] Slot Machine
-- [ ] Encryption Program
-- [ ] Hangman Game
-- [ ] Alarm Clock
-- [ ] Digital Clock
-- [ ] Stopwatch
-- [ ] Weather API Application
-
----
-
-# Repository Structure
-
-```
-Python
-│
-├── 01. Python Introduction and Print Statements
-├── 02. Variables
-├── 03. Type Casting
-├── 04. User Input
-├── 05. Madlibs Game
-├── 06. Arithmetic & Math
-├── 07. If Statements
-├── 08. Calculator Program
-├── 09. Weight Conversion Program
-├── 10. Temperature Conversion Program
-│
-├── ...
-│
-├── 77. Weather API Application
-│
-└── README.md
-```
-
----
-
-# Learning Methodology
-
-For every topic, I follow the same structured approach:
-
-- Learn the underlying concept.
-- Write example programs.
-- Solve practice problems.
-- Build mini projects whenever applicable.
-- Commit the completed topic to GitHub.
-- Move to the next concept.
-
-This repository grows incrementally, reflecting my actual learning progress.
-
----
-
-# Repository Highlights
-
-- Structured learning roadmap
-- Topic-wise organization
-- Beginner to advanced progression
-- Practical coding examples
-- Mini projects
-- Clean and readable code
-- Regular updates
-
----
-
-# Repository Statistics
-
-| Category | Details |
-|-----------|---------|
-| Language | Python |
-| Repository Type | Learning Repository |
-| Status | Active |
-| Learning Style | Hands-on Practice |
-| Progress | Updated Topic by Topic |
-| IDE | PyCharm |
-
----
-
-# Tools Used
-
-- Python 3.x
-- PyCharm IDE
-
----
-
-# How to Run
-
-Clone the repository:
-
-```bash
-git clone https://github.com/22054204/Python.git
-```
-
-Move into the repository:
-
-```bash
-cd Python
-```
-
-Run any program:
-
-```bash
-python filename.py
-```
-
----
-
-# Repository Purpose
-
-The primary goal of this repository is to document my Python learning journey while building a well-organized collection of Python programs, exercises, and projects. It also serves as a reference for revision, interview preparation, and future development.
-
----
-
-# License
-
-This project is available under the MIT License.
+This repository is maintained for educational purposes, personal practice, and future reference. Problem statements belong to their respective authors and platforms.

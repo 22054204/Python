@@ -1,25 +1,31 @@
-# Python Learning Repository
+# Python Programming 360
 
-A collection of my **Python programs and GeeksforGeeks solutions**, documenting my journey of learning and strengthening Python through hands-on practice.
+A collection of my **Python solutions** to problems from the **GeeksforGeeks Python Programming 360 Sheet**.
 
-I initially started learning Python in PyCharm and am now continuing through structured problem-solving on GeeksforGeeks, with the goal of building a strong foundation for **Machine Learning and Artificial Intelligence**.
+This repository documents my progress in Python programming and serves as a reference for practice and revision.
+
+**Practice Sheet:** [GeeksforGeeks – Python Programming 360](https://www.geeksforgeeks.org/explore/python-programming-360)
 
 ---
 
 ## Repository Overview
 
-This repository contains my original Python practice programs and is intended to grow with my accepted GeeksforGeeks submissions.
+This repository brings together problem statements and their corresponding accepted Python solutions.
 
-- **Python fundamentals:** [Print Statements](PrintStatements.py) and [Variables](Variables.py), written during my initial learning phase.
-- **GeeksforGeeks practice:** Python solutions from the [Python Programming 360 Sheet](https://www.geeksforgeeks.org/explore/python-programming-360), to be synchronized automatically.
+Each problem includes the following, where available:
 
-The goal is to keep each practice problem alongside its solution, including the problem statement, examples, and constraints wherever available, making revision easy.
+- Original problem statement
+- Input and output examples
+- Constraints
+- Accepted Python solution
+
+Keeping the problem statement and solution together makes it easier to understand, revisit, and revise previously solved problems.
 
 ---
 
-## Topics
+## Topics Covered
 
-I am working through the following topics:
+The practice sheet covers the following topics:
 
 - Input and Output
 - Data Types
@@ -29,47 +35,31 @@ I am working through the following topics:
 - Functions
 - Lists
 - Strings
-- Object-Oriented Programming
+- Object-Oriented Programming (OOP)
 - Advanced Python Concepts
 - Data Structures
 
 ---
 
-## Learning Approach
-
-1. Understand the concept and its syntax.
-2. Practice with small examples.
-3. Solve problems independently.
-4. Debug and improve solutions whenever necessary.
-5. Maintain accepted solutions on GitHub for future revision.
-
-I focus on writing simple, readable code and understanding the logic behind each solution rather than memorizing syntax or approaches.
-
----
-
 ## Purpose
 
-While Java remains my primary language for Data Structures and Algorithms, I am revisiting Python to prepare for further learning in Machine Learning, AI, and Data Science.
-
-This repository serves as a personal learning journal, a reference for revision, and a record of my progress.
+The goal of this repository is to strengthen my understanding of Python through consistent problem-solving and maintain a structured collection of solutions for future reference.
 
 ---
 
 ## Repository Details
 
-| | |
+| Category | Details |
 | --- | --- |
-| **Language** | Python |
-| **Practice Platform** | GeeksforGeeks |
-| **Learning Resource** | Python Programming 360 Sheet |
-| **Status** | Ongoing Learning |
+| Language | Python |
+| Platform | GeeksforGeeks |
+| Practice Sheet | Python Programming 360 |
+| Status | Ongoing |
 
-## Profiles & Resources
+## GeeksforGeeks Profile
 
-- [GeeksforGeeks Profile](https://www.geeksforgeeks.org/profile/ranjan22054204)
-- [Python Programming 360 Sheet](https://www.geeksforgeeks.org/explore/python-programming-360)
-- [LeetCode DSA Problems — Java](https://github.com/22054204/LeetCode-DSA-Problems)
+[**View my GeeksforGeeks profile**](https://www.geeksforgeeks.org/profile/ranjan22054204)
 
 ---
 
-This repository is maintained for educational purposes, personal practice, and future reference. Problem statements belong to their respective authors and platforms.
+This repository is maintained for educational purposes and personal practice. Problem statements belong to their respective authors and platforms.

@@ -1,4 +1,4 @@
 num = input()
 
 # code here
-print((int(num)) * 2)
+print((int(num))+(int(num)))

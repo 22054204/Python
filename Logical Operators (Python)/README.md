@@ -1,0 +1,8 @@
+<!-- GFGSync problem: logical-operators-1605596247--132814 | lang: python -->
+<h1><a href="https://www.geeksforgeeks.org/problems/logical-operators-1605596247--132814/1">Logical Operators</a></h1>
+
+**Difficulty:** Basic · **Language:** Python
+
+---
+
+<div><p><span>Given two boolean variables <strong>x</strong> and <strong>y</strong>, perform the following logical operations:</span></p><ul><li><span><strong>p:</strong> Logical AND of x and y.</span></li><li><span><strong>q:</strong> Logical OR of x and y.</span></li><li><span><strong>r:</strong> Logical NOT of x.</span></li><li><span><strong>s:</strong> Logical NOT of y.</span></li></ul><p><span><strong>Examples:</strong></span></p><pre><span><strong>Input:</strong> x = true, y = false</span><br><span><strong>Output:</strong> false true false true</span><br><span><strong>Explanation:</strong> The given logical operations are performed:</span><br><span>Logical AND of x and y = false</span><br><span>Logical OR of x and y = true</span><br><span>Logical NOT of x = false</span><br><span>Logical NOT of y = true</span><br><span>Hence, the output is false true false true.</span></pre><pre><span><strong>Input:</strong> x = true, y = true</span><br><span><strong>Output:</strong> true true false false</span><br><span><strong>Explanation:</strong> The given logical operations are performed:</span><br><span>Logical AND of x and y = true</span><br><span>Logical OR of x and y = true</span><br><span>Logical NOT of x = false</span><br><span>Logical NOT of y = false</span><br><span>Hence, the output is true true false false.</span></pre><p><strong>Expected Complexities:</strong></p><ul><li>Time Complexity: O(1)</li><li>Auxiliary Space: O(1)</li></ul></div>
